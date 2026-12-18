@@ -1,1 +1,1 @@
-"""Pydantic schemas for AI Product Manager Copilot."""
+"""Pydantic schemas for PrismPM."""

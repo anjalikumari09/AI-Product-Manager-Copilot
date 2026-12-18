@@ -1,4 +1,4 @@
-"""FastAPI application entrypoint with auth, workspace management, and copilot routers."""
+"""FastAPI application entrypoint with auth, workspace management, and PrismPM routers."""
 
 from contextlib import asynccontextmanager
 
@@ -32,9 +32,9 @@ async def lifespan(_app: FastAPI):
 
 
 app = FastAPI(
-    title="AI Product Manager Copilot API",
+    title="PrismPM API",
     version="0.1.0",
-    description="Evidence-grounded AI Product Manager Copilot with strict workspace isolation.",
+    description="Evidence-grounded AI Product Manager assistant (PrismPM) with strict workspace isolation.",
     lifespan=lifespan,
 )
 
@@ -46,7 +46,7 @@ app.include_router(documents.router)
 @app.get("/")
 def root():
     return {
-        "app": "AI Product Manager Copilot API",
+        "app": "PrismPM API",
         "docs": "/docs",
         "health": "/health",
         "frontend_hint": "Run Streamlit UI on http://localhost:8501",

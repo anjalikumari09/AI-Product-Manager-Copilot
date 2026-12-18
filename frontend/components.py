@@ -1,4 +1,4 @@
-"""Reusable Streamlit UI widgets and Plotly charts for the PM Copilot."""
+"""Reusable Streamlit UI widgets and Plotly charts for PrismPM."""
 
 from __future__ import annotations
 

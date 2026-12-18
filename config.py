@@ -1,4 +1,4 @@
-"""Centralized configuration for AI Product Manager Copilot."""
+"""Centralized configuration for PrismPM."""
 
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ CHROMA_DIR = DATA_DIR / "chroma_db"
 class Settings:
     """Application settings loaded from environment variables with safe local defaults."""
 
-    app_name: str = "AI Product Manager Copilot"
+    app_name: str = "PrismPM"
     database_url: str = os.getenv(
         "DATABASE_URL",
         f"sqlite:///{(DATA_DIR / 'copilot.db').as_posix()}",

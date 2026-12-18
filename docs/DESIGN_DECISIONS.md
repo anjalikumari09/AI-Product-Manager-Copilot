@@ -1,4 +1,4 @@
-# AI Product Manager Copilot — Architecture & Design Decisions
+# PrismPM — Architecture & Design Decisions
 
 This document answers the seven foundational design questions from `AI_Product_Manager_Copilot_Project_Brief.md` (Section 6) and defines the Milestone 1–4 implementation architecture aligned with `AI_PM_Copilot_System_Design_Guide (1).pdf`.
 

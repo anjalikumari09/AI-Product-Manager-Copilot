@@ -71,7 +71,7 @@ def answer_pm_question(
             f"Retrieved Evidence Quotes (cite feedback_ids): {citations}\n\n"
             "Answer concisely and cite specific feedback_ids from the retrieved quotes."
         ),
-        system_instruction="You are an evidence-grounded AI Product Manager Copilot. Never invent counts or feedback IDs.",
+        system_instruction="You are PrismPM, an evidence-grounded AI Product Manager assistant. Never invent counts or feedback IDs.",
     )
 
     if llm_answer:

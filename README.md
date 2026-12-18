@@ -1,6 +1,6 @@
-# AI Product Manager Copilot
+# PrismPM
 
-An evidence-grounded AI Product Manager Copilot built around **traceability, human-in-the-loop control, and workspace isolation**.
+PrismPM is an evidence-grounded AI Product Manager assistant built around **traceability, human-in-the-loop control, and workspace isolation**.
 
 ## Key Capabilities
 1. **Authentication & Workspace Isolation**: Multi-workspace support with JWT/hashed-password auth so each product/team keeps its feedback, analytics, priorities, and PRDs strictly isolated.

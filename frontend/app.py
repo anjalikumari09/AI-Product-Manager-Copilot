@@ -1,4 +1,4 @@
-"""Streamlit frontend entrypoint for AI Product Manager Copilot."""
+"""Streamlit frontend entrypoint for PrismPM."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from frontend.dashboard import (
 
 API_BASE = os.getenv("COPILOT_API_URL", "http://127.0.0.1:8000")
 
-st.set_page_config(page_title="AI Product Manager Copilot", layout="wide")
+st.set_page_config(page_title="PrismPM", layout="wide")
 
 
 def _headers() -> dict:
@@ -75,7 +75,7 @@ def api_patch(path: str, json_body: dict, workspace_id: str):
 
 
 def main() -> None:
-    st.title("AI Product Manager Copilot")
+    st.title("PrismPM")
     st.caption("Evidence-grounded customer discovery, configurable prioritization, PRDs & roadmaps.")
 
     if "token" not in st.session_state:
@@ -130,7 +130,7 @@ def main() -> None:
         "Insights & Themes",
         "Prioritization & Review",
         "PRDs & Roadmap",
-        "AI Copilot Chat",
+        "PrismPM Chat",
     ])
     with t1:
         render_insights_tab(api_get, api_post, workspace_id)

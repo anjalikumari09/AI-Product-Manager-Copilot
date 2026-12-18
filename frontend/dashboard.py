@@ -199,7 +199,7 @@ def render_chat_tab(api_post, workspace_id: str) -> None:
         st.session_state.chat_history = []
 
     question = st.text_input("Ask a question (e.g., 'What are the biggest login issues?' or 'Should we prioritize dark mode?')")
-    if st.button("Ask Copilot") and question.strip():
+    if st.button("Ask PrismPM") and question.strip():
         res = api_post("/chat", json_body={"question": question.strip(), "top_k": 6}, workspace_id=workspace_id)
         if res:
             st.session_state.chat_history.insert(0, {"q": question.strip(), "res": res})
