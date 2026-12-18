@@ -1,0 +1,9 @@
+feature_area,active_users,adoption_rate,funnel_dropoff_rate,retention_impact,ticket_volume,period_label
+Login & Authentication,14500,0.92,0.38,-0.18,412,last_30_days
+Performance & Speed,12100,0.84,0.29,-0.14,295,last_30_days
+Export & Reporting,4200,0.34,0.22,0.08,164,last_30_days
+Billing & Payments,8900,0.78,0.44,-0.25,338,last_30_days
+Notifications & Alerts,9800,0.61,0.12,-0.03,95,last_30_days
+UI & Dark Mode,150,0.04,0.02,0.00,6,last_30_days
+Onboarding & Usability,11200,0.88,0.11,0.22,42,last_30_days
+Integrations & API,2600,0.21,0.19,0.12,88,last_30_days
