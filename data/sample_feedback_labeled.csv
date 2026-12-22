@@ -1,0 +1,57 @@
+customer_id,source,record_type,rating,severity,created_at,feedback_text,expected_sentiment,expected_theme
+cust_001,app_store,feedback,1,high,2026-11-01,"Login keeps timing out after the latest update and 2FA code never arrives.",negative,Login & Authentication
+cust_001,app_store,feedback,1,high,2026-11-01,"Login keeps timing out after the latest update and 2FA code never arrives.",negative,Login & Authentication
+cust_002,zendesk,support_ticket,1,critical,2026-11-02,"SSO login fails for Okta enterprise users with redirect error 403. Contact me at john.doe@acme.com or 555-234-5678.",negative,Login & Authentication
+cust_003,play_store,feedback,2,high,2026-11-02,"Cannot reset password, the reset link expires immediately before I can open it.",negative,Login & Authentication
+cust_004,zendesk,support_ticket,1,high,2026-11-03,"Great job breaking login again after the update, love waiting 10 minutes to sign in!",negative,Login & Authentication
+cust_005,intercom,support_ticket,2,medium,2026-11-04,"Please add Google and Microsoft SSO login so our team stops managing separate passwords.",negative,Login & Authentication
+cust_006,g2,feedback,2,medium,2026-11-05,"Session logs me out every 15 minutes while I am writing a report. Very frustrating.",negative,Login & Authentication
+cust_007,zendesk,support_ticket,1,critical,2026-11-06,"Two-factor authentication SMS fails internationally, locking out our EU team.",negative,Login & Authentication
+cust_008,app_store,feedback,2,high,2026-11-07,"Biometric FaceID login stopped working on iOS after version 4.2.",negative,Login & Authentication
+cust_009,sales_call,transcript,3,medium,2026-11-08,"Enterprise prospect asked for SAML SSO and role-based access control before signing annual contract.",neutral,Login & Authentication
+cust_010,app_store,feedback,2,high,2026-11-03,"Dashboard takes 12 seconds to load whenever we open monthly analytics.",negative,Performance & Speed
+cust_011,play_store,feedback,1,high,2026-11-04,"App freezes and crashes when scrolling through more than 200 tickets on mobile.",negative,Performance & Speed
+cust_012,g2,feedback,2,medium,2026-11-05,"App is very slow when switching workspaces.",negative,Performance & Speed
+cust_013,trustpilot,feedback,2,medium,2026-11-05,"App is very slow when switching workspaces.",negative,Performance & Speed
+cust_014,zendesk,support_ticket,2,high,2026-11-06,"Search results take forever to load and sometimes time out with a blank screen.",negative,Performance & Speed
+cust_015,intercom,feedback,2,medium,2026-11-07,"Mobile app battery drain and lag have gotten much worse since last release.",negative,Performance & Speed
+cust_016,zendesk,support_ticket,1,high,2026-11-08,"Page hangs for 20 seconds when uploading a 5MB CSV file.",negative,Performance & Speed
+cust_017,app_store,feedback,2,medium,2026-11-09,"Charts stutter and lag on Safari desktop.",negative,Performance & Speed
+cust_018,play_store,feedback,2,medium,2026-11-10,"Muy lento al cargar el panel principal en Android, por favor optimicen la velocidad.",negative,Performance & Speed
+cust_019,g2,feature_request,3,medium,2026-11-03,"We desperately need PDF and CSV export for weekly executive reports.",neutral,Export & Reporting
+cust_020,intercom,feature_request,3,medium,2026-11-04,"Please add scheduled weekly email PDF reports for leadership.",neutral,Export & Reporting
+cust_021,zendesk,support_ticket,2,high,2026-11-05,"CSV export cuts off special UTF-8 characters and breaks Excel formatting.",negative,Export & Reporting
+cust_022,sales_call,transcript,3,medium,2026-11-06,"Customer wants one-click PowerPoint or PDF executive summary export.",neutral,Export & Reporting
+cust_023,g2,feature_request,4,low,2026-11-07,"Love the charts, would be awesome to export dashboards directly to PDF and CSV.",positive,Export & Reporting
+cust_024,intercom,feature_request,3,medium,2026-11-08,"Add custom report templates and export to Google Sheets or Excel.",neutral,Export & Reporting
+cust_025,zendesk,support_ticket,2,medium,2026-11-09,"Export button fails silently when the table has more than 5000 rows.",negative,Export & Reporting
+cust_026,app_store,feature_request,3,medium,2026-11-10,"Need ability to export filtered customer feedback lists as CSV.",neutral,Export & Reporting
+cust_027,zendesk,support_ticket,1,critical,2026-11-04,"Credit card checkout throws payment gateway error 502 and double-charged our account.",negative,Billing & Payments
+cust_028,intercom,support_ticket,1,critical,2026-11-05,"Invoice PDF download is broken and shows wrong VAT tax calculation.",negative,Billing & Payments
+cust_029,zendesk,support_ticket,2,high,2026-11-06,"Unable to update billing card without contacting support.",negative,Billing & Payments
+cust_030,g2,feedback,2,high,2026-11-07,"Pricing tiers are confusing and upgrading seats mid-month failed at checkout.",negative,Billing & Payments
+cust_031,zendesk,support_ticket,1,critical,2026-11-08,"Payment failed repeatedly with Stripe timeout during annual renewal.",negative,Billing & Payments
+cust_032,intercom,support_ticket,2,medium,2026-11-09,"Please allow self-serve seat cancellation and prorated billing receipts.",negative,Billing & Payments
+cust_033,app_store,feedback,2,medium,2026-11-05,"Getting way too many duplicate email notifications for every tiny comment.",negative,Notifications & Alerts
+cust_034,play_store,feedback,2,medium,2026-11-06,"Notification settings do not save; I keep receiving spammy alerts every hour.",negative,Notifications & Alerts
+cust_035,intercom,feature_request,3,low,2026-11-07,"Need Slack digest notifications instead of 50 individual emails a day.",neutral,Notifications & Alerts
+cust_036,zendesk,support_ticket,2,medium,2026-11-08,"Push notifications on Android arrive 3 hours late or not at all.",negative,Notifications & Alerts
+cust_037,g2,feature_request,3,medium,2026-11-09,"Let users mute noisy threads and configure daily digest alerts.",neutral,Notifications & Alerts
+cust_vocal_99,app_store,feature_request,3,low,2026-11-01,"Please add dark mode, the white background hurts my eyes at night.",neutral,UI & Dark Mode
+cust_vocal_99,intercom,feature_request,3,low,2026-11-02,"Still waiting for dark mode theme across the dashboard.",neutral,UI & Dark Mode
+cust_vocal_99,g2,feature_request,3,low,2026-11-03,"Dark mode support is my number one feature request for the UI.",neutral,UI & Dark Mode
+cust_vocal_99,zendesk,feature_request,2,low,2026-11-04,"Why is there no dark mode yet? Every modern app has dark mode.",negative,UI & Dark Mode
+cust_vocal_99,play_store,feature_request,3,low,2026-11-05,"Add dark mode toggle in user preferences soon please.",neutral,UI & Dark Mode
+cust_038,g2,feedback,5,low,2026-11-06,"The onboarding checklist and workspace switcher are super intuitive and fast!",positive,Onboarding & Usability
+cust_039,app_store,feedback,5,low,2026-11-07,"Customer support team resolved our API setup question within 10 minutes, awesome product.",positive,Onboarding & Usability
+cust_040,trustpilot,feedback,5,low,2026-11-08,"Clean interface and easy CSV import saved our product team hours every week.",positive,Onboarding & Usability
+cust_041,g2,feedback,4,low,2026-11-09,"Great analytics overview, though onboarding tooltips could explain scoring weights better.",positive,Onboarding & Usability
+cust_042,play_store,feedback,4,low,2026-11-10,"Very helpful workspace separation for managing multiple client products.",positive,Onboarding & Usability
+cust_043,intercom,feature_request,3,medium,2026-11-11,"Add two-way Jira and Linear sync so approved stories become tickets automatically.",neutral,Integrations & API
+cust_044,sales_call,transcript,4,medium,2026-11-12,"Team wants webhook and Slack integration when critical support tickets spike.",positive,Integrations & API
+cust_045,g2,feature_request,3,medium,2026-11-12,"Provide a REST API and Zapier connector to stream Zendesk tickets automatically.",neutral,Integrations & API
+cust_046,zendesk,support_ticket,2,medium,2026-11-13,"Webhook payload documentation is outdated and missing signature verification examples.",negative,Integrations & API
+cust_047,intercom,feature_request,3,medium,2026-11-13,"Need native GitHub issues integration to link customer bugs to engineering PRs.",neutral,Integrations & API
+cust_spam_1,web,feedback,1,low,2026-11-14,"https://free-crypto-bonus.example.com",invalid,Noise
+cust_spam_2,web,feedback,1,low,2026-11-14,"aaaaa",invalid,Noise
+cust_spam_3,web,feedback,3,low,2026-11-14,"ok",invalid,Noise

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/copilot.db
+data/chroma_db/
+data/uploads/
+.env
